@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: board
+
+  #mariaDB Connection
+  datasource:
+    driver-class-name: org.mariadb.jdbc.Driver
+    url: jdbc:mariadb://localhost:3306/board_db
+    username: root
+    password: "@ghkd9359"
+
+#mybatis config
+mybatis:
+  mapper-locations: classpath:mapper/**/*.xml
+  type-aliases-package: com.example.board.domain
+
+# Swagger / OpenAPI 기본 설정 (선택)
+springdoc:
+  swagger-ui:
+    path: /swagger-ui
+  api-docs:
+    path: /v3/api-docs
+
+server:
+  port: 8080
